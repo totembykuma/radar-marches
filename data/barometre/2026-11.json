@@ -1,0 +1,698 @@
+{
+"mois": "2026-11",
+"avis_boamp": 9305,
+"appels": 2582,
+"par_metier": {
+"nettoyage": {
+"n": 174,
+"pme": 83,
+"top_deps": [
+[
+"13",
+17
+],
+[
+"75",
+12
+],
+[
+"93",
+11
+],
+[
+"67",
+9
+],
+[
+"44",
+9
+]
+]
+},
+"espaces-verts": {
+"n": 230,
+"pme": 138,
+"top_deps": [
+[
+"59",
+20
+],
+[
+"13",
+12
+],
+[
+"06",
+10
+],
+[
+"95",
+10
+],
+[
+"78",
+10
+]
+]
+},
+"peinture": {
+"n": 241,
+"pme": 194,
+"top_deps": [
+[
+"75",
+19
+],
+[
+"77",
+17
+],
+[
+"13",
+16
+],
+[
+"93",
+13
+],
+[
+"91",
+13
+]
+]
+},
+"electricite": {
+"n": 436,
+"pme": 347,
+"top_deps": [
+[
+"75",
+34
+],
+[
+"77",
+31
+],
+[
+"13",
+25
+],
+[
+"93",
+24
+],
+[
+"91",
+23
+]
+]
+},
+"plomberie-cvc": {
+"n": 473,
+"pme": 362,
+"top_deps": [
+[
+"75",
+40
+],
+[
+"93",
+29
+],
+[
+"78",
+25
+],
+[
+"59",
+25
+],
+[
+"92",
+25
+]
+]
+},
+"menuiserie": {
+"n": 310,
+"pme": 247,
+"top_deps": [
+[
+"75",
+24
+],
+[
+"77",
+16
+],
+[
+"59",
+15
+],
+[
+"95",
+15
+],
+[
+"78",
+14
+]
+]
+},
+"maconnerie-gros-oeuvre": {
+"n": 427,
+"pme": 340,
+"top_deps": [
+[
+"75",
+26
+],
+[
+"13",
+23
+],
+[
+"94",
+20
+],
+[
+"35",
+19
+],
+[
+"93",
+17
+]
+]
+},
+"couverture": {
+"n": 210,
+"pme": 180,
+"top_deps": [
+[
+"75",
+13
+],
+[
+"69",
+13
+],
+[
+"31",
+11
+],
+[
+"78",
+10
+],
+[
+"70",
+9
+]
+]
+},
+"platrerie": {
+"n": 105,
+"pme": 91,
+"top_deps": [
+[
+"13",
+11
+],
+[
+"30",
+9
+],
+[
+"91",
+8
+],
+[
+"75",
+7
+],
+[
+"83",
+7
+]
+]
+},
+"carrelage-sols": {
+"n": 23,
+"pme": 17,
+"top_deps": [
+[
+"17",
+3
+],
+[
+"02",
+2
+],
+[
+"60",
+2
+],
+[
+"45",
+2
+],
+[
+"35",
+2
+]
+]
+},
+"voirie-vrd": {
+"n": 326,
+"pme": 232,
+"top_deps": [
+[
+"69",
+15
+],
+[
+"59",
+15
+],
+[
+"68",
+14
+],
+[
+"62",
+13
+],
+[
+"75",
+12
+]
+]
+},
+"restauration": {
+"n": 137,
+"pme": 80,
+"top_deps": [
+[
+"75",
+14
+],
+[
+"59",
+13
+],
+[
+"93",
+12
+],
+[
+"78",
+9
+],
+[
+"31",
+8
+]
+]
+},
+"formation": {
+"n": 121,
+"pme": 65,
+"top_deps": [
+[
+"75",
+34
+],
+[
+"92",
+13
+],
+[
+"78",
+13
+],
+[
+"95",
+10
+],
+[
+"93",
+10
+]
+]
+},
+"communication-web": {
+"n": 146,
+"pme": 94,
+"top_deps": [
+[
+"75",
+29
+],
+[
+"92",
+15
+],
+[
+"93",
+13
+],
+[
+"69",
+11
+],
+[
+"94",
+8
+]
+]
+},
+"informatique": {
+"n": 233,
+"pme": 132,
+"top_deps": [
+[
+"75",
+65
+],
+[
+"92",
+30
+],
+[
+"93",
+29
+],
+[
+"78",
+23
+],
+[
+"69",
+22
+]
+]
+},
+"securite": {
+"n": 155,
+"pme": 95,
+"top_deps": [
+[
+"75",
+25
+],
+[
+"92",
+18
+],
+[
+"78",
+17
+],
+[
+"91",
+13
+],
+[
+"93",
+13
+]
+]
+},
+"transport": {
+"n": 27,
+"pme": 13,
+"top_deps": [
+[
+"75",
+7
+],
+[
+"77",
+4
+],
+[
+"92",
+4
+],
+[
+"93",
+4
+],
+[
+"95",
+4
+]
+]
+}
+},
+"par_region": [
+[
+"Île-de-France",
+558
+],
+[
+"Auvergne-Rhône-Alpes",
+311
+],
+[
+"Hauts-de-France",
+250
+],
+[
+"Provence-Alpes-Côte d'Azur",
+238
+],
+[
+"Nouvelle-Aquitaine",
+228
+],
+[
+"Occitanie",
+223
+],
+[
+"Grand Est",
+192
+],
+[
+"Normandie",
+141
+],
+[
+"Outre-mer",
+140
+],
+[
+"Pays de la Loire",
+139
+],
+[
+"Bourgogne-Franche-Comté",
+122
+],
+[
+"Centre-Val de Loire",
+121
+],
+[
+"Bretagne",
+119
+]
+],
+"top_deps": [
+[
+"75",
+14
+],
+[
+"59",
+13
+],
+[
+"93",
+12
+],
+[
+"78",
+9
+],
+[
+"44",
+9
+],
+[
+"31",
+8
+],
+[
+"77",
+7
+],
+[
+"92",
+7
+],
+[
+"94",
+6
+],
+[
+"38",
+6
+]
+],
+"top_acheteurs": [
+[
+"Rennes Métropole",
+11
+],
+[
+"Eurométropole de Strasbourg",
+9
+],
+[
+"Bordeaux Métropole",
+8
+],
+[
+"Mairie de Brive",
+7
+],
+[
+"Paris Musées",
+7
+],
+[
+"Ville Bourges",
+7
+],
+[
+"Collectivité de Corse",
+7
+],
+[
+"Nantes Métropole",
+7
+],
+[
+"Département du Puy-de-Dôme",
+7
+],
+[
+"Toulouse Métropole",
+6
+]
+],
+"precedent": {
+"mois": "2026-10",
+"appels": 3224,
+"par_metier": {
+"nettoyage": 236,
+"espaces-verts": 299,
+"peinture": 267,
+"electricite": 512,
+"plomberie-cvc": 533,
+"menuiserie": 356,
+"maconnerie-gros-oeuvre": 489,
+"couverture": 256,
+"platrerie": 126,
+"carrelage-sols": 23,
+"voirie-vrd": 394,
+"restauration": 209,
+"formation": 168,
+"communication-web": 191,
+"informatique": 299,
+"securite": 202,
+"transport": 26
+}
+},
+"reperes": {
+"nettoyage": {
+"n": 2566,
+"montant_median": 150000,
+"offres_median": 4
+},
+"espaces-verts": {
+"n": 4456,
+"montant_median": 143379,
+"offres_median": 3.0
+},
+"peinture": {
+"n": 1920,
+"montant_median": 70000,
+"offres_median": 4.0
+},
+"electricite": {
+"n": 4642,
+"montant_median": 105833,
+"offres_median": 3.0
+},
+"plomberie-cvc": {
+"n": 3796,
+"montant_median": 137832,
+"offres_median": 3
+},
+"menuiserie": {
+"n": 4395,
+"montant_median": 95980,
+"offres_median": 3
+},
+"maconnerie-gros-oeuvre": {
+"n": 14070,
+"montant_median": 124863,
+"offres_median": 4
+},
+"couverture": {
+"n": 4217,
+"montant_median": 112945,
+"offres_median": 3
+},
+"platrerie": {
+"n": 2425,
+"montant_median": 87000,
+"offres_median": 4.0
+},
+"carrelage-sols": {
+"n": 1311,
+"montant_median": 60570,
+"offres_median": 4
+},
+"voirie-vrd": {
+"n": 10815,
+"montant_median": 261747,
+"offres_median": 4
+},
+"restauration": {
+"n": 1335,
+"montant_median": 200000,
+"offres_median": 3
+},
+"formation": {
+"n": 2169,
+"montant_median": 100000,
+"offres_median": 4.0
+},
+"communication-web": {
+"n": 1571,
+"montant_median": 91666,
+"offres_median": 3.0
+},
+"informatique": {
+"n": 6425,
+"montant_median": 171540,
+"offres_median": 1.0
+},
+"securite": {
+"n": 1325,
+"montant_median": 160075,
+"offres_median": 4.0
+},
+"transport": {
+"n": 1561,
+"montant_median": 220550,
+"offres_median": 2.0
+}
+},
+"calcule_le": "2026-12-01"
+}
