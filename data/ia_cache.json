@@ -1,46 +1,4 @@
 {
- "26-101245": {
-  "resume": "Prestations d'accueil physique et téléphonique et de gestion du courrier pour l'Université Paris Dauphine - PSL, à Paris.",
-  "score": 1,
-  "a_verifier": [],
-  "hors_metier": true,
-  "jour": "2026-10-20"
- },
- "26-101403": {
-  "resume": "Nettoyage des locaux, sols et vitres de plusieurs sites de l'Institut Agro (départements 21, 49, 63 et 75) pour l'INESAAE.",
-  "score": 3,
-  "a_verifier": [],
-  "hors_metier": false,
-  "jour": "2026-10-20"
- },
- "26-101683": {
-  "resume": "À La Trinité (Martinique), sécurité des personnes et des biens et sécurité incendie en deux lots : Hôtel de Ville et annexes, puis réunions et manifestations communales.",
-  "score": 4,
-  "a_verifier": [],
-  "hors_metier": false,
-  "jour": "2026-10-20"
- },
- "26-101664": {
-  "resume": "Le Muséum national d'Histoire naturelle lance un accord-cadre de prestations de propreté et d'hygiène pour ses sites répartis dans six départements (Paris, Finistère, Indre, Yvelines, Essonne, Alpes-Maritimes).",
-  "score": 2,
-  "a_verifier": [],
-  "hors_metier": false,
-  "jour": "2026-10-21"
- },
- "26-101642": {
-  "resume": "La commune de Forbach lance un marché de nettoyage de ses bâtiments communaux, dans le secteur de Forbach (Moselle). Durée et montant non précisés dans l'avis.",
-  "score": 4,
-  "a_verifier": [],
-  "hors_metier": false,
-  "jour": "2026-10-21"
- },
- "26-102545": {
-  "resume": "Travaux de délocalisation du service des Urgences de l'hôpital Max Fourestier à Nanterre (CASH), découpés en lots : gros œuvre, électricité, plomberie-CVC, sols, fluides médicaux.",
-  "score": 2,
-  "a_verifier": [],
-  "hors_metier": false,
-  "jour": "2026-10-22"
- },
  "26-103122": {
   "resume": "La BnF à Paris recherche un prestataire pour nettoyer l'esplanade, les escaliers, le jardin central, les rues jardins, la rue intérieure et le parking privé du site François-Mitterrand.",
   "score": 3,
@@ -208,5 +166,33 @@
   "a_verifier": [],
   "hors_metier": false,
   "jour": "2026-12-03"
+ },
+ "26-117925": {
+  "resume": "Nettoyage des aires sportives intérieures de l'INSEP à Paris, pour un site unique ; durée et montant non précisés.",
+  "score": 4,
+  "a_verifier": [],
+  "hors_metier": false,
+  "jour": "2026-12-07"
+ },
+ "26-117679": {
+  "resume": "Nettoyage des locaux et vitrerie du site ATLAS à Bordeaux, pour l'OPCO ATLAS ; durée et montant non précisés.",
+  "score": 4,
+  "a_verifier": [],
+  "hors_metier": false,
+  "jour": "2026-12-07"
+ },
+ "26-117851": {
+  "resume": "Nettoyage des sites gérés par le CROUS de Versailles, répartis sur huit départements d'Île-de-France ; marché multi-sites, durée et montant non précisés.",
+  "score": 2,
+  "a_verifier": [],
+  "hors_metier": false,
+  "jour": "2026-12-07"
+ },
+ "26-117371": {
+  "resume": "Nettoyage des bâtiments du Domaine de Chantilly (Oise) pour la Fondation d'Aumale ; durée et montant non précisés.",
+  "score": 3,
+  "a_verifier": [],
+  "hors_metier": false,
+  "jour": "2026-12-07"
  }
 }
