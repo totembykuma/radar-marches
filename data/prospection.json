@@ -1427,7 +1427,44 @@
   "c70e2746e043b1de2f3fd97c",
   "9ecad8b34a35b6ca18cbcc26",
   "82322039b4f6322603969598",
-  "e9a13ca6b3102f4545fd4801"
+  "e9a13ca6b3102f4545fd4801",
+  "08acf74e0a3783dd8275da37",
+  "3ee5a641a3ddf6911e1031bd",
+  "cefbd7e0a8bda78ea8f7f2ec",
+  "7f11f5fcb86deca6afdf67b7",
+  "b52ee15aabb348f88baeb766",
+  "e8e398dbde708db0308c404e",
+  "6ae3fa1982b2d0064aebaabf",
+  "6dd91af7cfa3972ab3ccc29a",
+  "afd859974fe51d4e5e09a622",
+  "838fd84bf1b4fcfaf0c4d667",
+  "ff08a2bd9674edd1d187c71e",
+  "fa854236857b051c23231bc3",
+  "924e2968bb2a7b1695636f02",
+  "377eeec0d03d1807220c567f",
+  "e12362501d0f48978e692027",
+  "0e9aa2ab943ad2de6ebeef97",
+  "8e1bae1c73aa900394b43813",
+  "98119ba66eca86232103f43b",
+  "70f481f4618433be57053206",
+  "d100b43d51c92aeb4b7027d6",
+  "28f1a98ba58e7284fa1a3d8d",
+  "2be306004c37a009ec5ddc84",
+  "187e74e132636e85747205a3",
+  "b37f60fa641d569125288031",
+  "5e8f0a4a4ca884f9f2a74f32",
+  "10e6137657b01c2d6df21217",
+  "e67ac8badbda4458e57f71c3",
+  "d78a80a504a1bf72b584f476",
+  "e7c6ea6c6575e369d9f85f12",
+  "84504948ed83fba1b967fc9e",
+  "788dbe351bfc613231958591",
+  "bae7cc52ebe5f8925d01aa18",
+  "2a3f321de892254c809a5388",
+  "0df6eaaef7c2b2c07cfdd100",
+  "67b7a0a2dbe939f961af2fdb",
+  "4585765e69c6192a780a27b1",
+  "290e0a4bdb3539d08de6ae7e"
  ],
  "journal": [
   {
@@ -5028,7 +5065,8 @@
      "36"
     ]
    },
-   "relances": 0
+   "relances": 0,
+   "relance_faite": true
   },
   {
    "date": "2026-12-03",
@@ -5212,7 +5250,8 @@
      "69"
     ]
    },
-   "relances": 0
+   "relances": 0,
+   "relance_faite": true
   },
   {
    "date": "2026-12-04",
@@ -5394,6 +5433,115 @@
     "01a241dd-8175-7998-9033-e9d00985c0e3": [
      "electricite",
      "83"
+    ]
+   },
+   "relances": 0
+  },
+  {
+   "date": "2026-12-08",
+   "envoyes": 20,
+   "ids": [
+    "01a25730-8fb8-7977-9f39-a96a04f835ec",
+    "01a25730-8ff6-7858-bf71-a07a98d31632",
+    "01a25730-9034-7042-bfb7-87c733611901",
+    "01a25730-907b-7696-84b1-c592696792ad",
+    "01a25730-90c4-7187-a5ad-cfe41cce8f98",
+    "01a25730-90fa-79b3-8e21-881ad7a76cc6",
+    "01a25730-9141-75e1-b7c7-588dff220621",
+    "01a25730-9184-7e1b-bdba-c2e0557b7fd3",
+    "01a25730-91c1-798c-b0e9-c753ffcf8ab6",
+    "01a25730-9207-7a05-9b22-577c75b4f8ac",
+    "01a25730-a5f4-73fd-8e57-f9e780fa08e5",
+    "01a25730-a62d-7231-aa26-b5cdba51e6cb",
+    "01a25730-a677-7069-b04d-e88d50bd58c2",
+    "01a25730-a6c7-7333-857c-7caca5a3f1cf",
+    "01a25730-a70a-793a-bade-292487e32ef2",
+    "01a25730-a768-7f1d-8278-bc09a5c257ac",
+    "01a25730-a7a6-730c-8a82-82dbd048ad19",
+    "01a25730-a7e5-79ce-9233-b4c455866782",
+    "01a25730-a82f-7b16-be8f-d07d9c204fd7",
+    "01a25730-a86d-7cd3-9226-de4f9cf60d75"
+   ],
+   "suivi": {
+    "01a25730-8fb8-7977-9f39-a96a04f835ec": [
+     "securite",
+     "974"
+    ],
+    "01a25730-8ff6-7858-bf71-a07a98d31632": [
+     "securite",
+     "974"
+    ],
+    "01a25730-9034-7042-bfb7-87c733611901": [
+     "securite",
+     "974"
+    ],
+    "01a25730-907b-7696-84b1-c592696792ad": [
+     "informatique",
+     "31"
+    ],
+    "01a25730-90c4-7187-a5ad-cfe41cce8f98": [
+     "nettoyage",
+     "68"
+    ],
+    "01a25730-90fa-79b3-8e21-881ad7a76cc6": [
+     "nettoyage",
+     "51"
+    ],
+    "01a25730-9141-75e1-b7c7-588dff220621": [
+     "nettoyage",
+     "68"
+    ],
+    "01a25730-9184-7e1b-bdba-c2e0557b7fd3": [
+     "informatique",
+     "75"
+    ],
+    "01a25730-91c1-798c-b0e9-c753ffcf8ab6": [
+     "couverture",
+     "80"
+    ],
+    "01a25730-9207-7a05-9b22-577c75b4f8ac": [
+     "plomberie-cvc",
+     "70"
+    ],
+    "01a25730-a5f4-73fd-8e57-f9e780fa08e5": [
+     "plomberie-cvc",
+     "21"
+    ],
+    "01a25730-a62d-7231-aa26-b5cdba51e6cb": [
+     "restauration",
+     "974"
+    ],
+    "01a25730-a677-7069-b04d-e88d50bd58c2": [
+     "restauration",
+     "974"
+    ],
+    "01a25730-a6c7-7333-857c-7caca5a3f1cf": [
+     "restauration",
+     "974"
+    ],
+    "01a25730-a70a-793a-bade-292487e32ef2": [
+     "informatique",
+     "33"
+    ],
+    "01a25730-a768-7f1d-8278-bc09a5c257ac": [
+     "espaces-verts",
+     "31"
+    ],
+    "01a25730-a7a6-730c-8a82-82dbd048ad19": [
+     "espaces-verts",
+     "75"
+    ],
+    "01a25730-a7e5-79ce-9233-b4c455866782": [
+     "maconnerie-gros-oeuvre",
+     "69"
+    ],
+    "01a25730-a82f-7b16-be8f-d07d9c204fd7": [
+     "voirie-vrd",
+     "95"
+    ],
+    "01a25730-a86d-7cd3-9226-de4f9cf60d75": [
+     "nettoyage",
+     "67"
     ]
    },
    "relances": 0
