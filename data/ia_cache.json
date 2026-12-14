@@ -1,53 +1,4 @@
 {
- "26-103122": {
-  "resume": "La BnF à Paris recherche un prestataire pour nettoyer l'esplanade, les escaliers, le jardin central, les rues jardins, la rue intérieure et le parking privé du site François-Mitterrand.",
-  "score": 3,
-  "a_verifier": [],
-  "hors_metier": false,
-  "jour": "2026-10-26"
- },
- "26-103462": {
-  "resume": "L'IGESA, à Paris, recherche un prestataire pour la lutte contre les nuisibles et la désinfection de réseaux et d'équipements dans ses établissements.",
-  "score": 2,
-  "a_verifier": [],
-  "hors_metier": false,
-  "jour": "2026-10-26"
- },
- "26-103805": {
-  "resume": "Prestations de nettoyage des bâtiments communaux de la commune du Plessis-Robinson (92). L'avis ne précise ni durée, ni lots, ni montant.",
-  "score": 4,
-  "a_verifier": [],
-  "hors_metier": false,
-  "jour": "2026-10-27"
- },
- "26-104015": {
-  "resume": "Désinfection par bio-décontamination du laboratoire L3 de l'ANSM, sur des sites des départements 75, 93 et 34. L'avis ne précise ni durée ni montant.",
-  "score": 2,
-  "a_verifier": [],
-  "hors_metier": false,
-  "jour": "2026-10-27"
- },
- "26-104518": {
-  "resume": "Nettoyage spécialisé et décontamination du stand de tir intérieur de la DTPN Martinique, en 2 lots. Durée et montant non précisés.",
-  "score": 3,
-  "a_verifier": [],
-  "hors_metier": false,
-  "jour": "2026-10-28"
- },
- "26-104911": {
-  "resume": "Accord-cadre de prestations de mise en propreté pour services et établissements publics de l'État en Île-de-France (8 départements). Durée, lots et montant non précisés.",
-  "score": 2,
-  "a_verifier": [],
-  "hors_metier": false,
-  "jour": "2026-10-29"
- },
- "26-104731": {
-  "resume": "Nettoyage courant des locaux et des surfaces vitrées de l'ENSA-PLV, école d'architecture à Paris. Durée, lots et montant non précisés.",
-  "score": 4,
-  "a_verifier": [],
-  "hors_metier": false,
-  "jour": "2026-10-29"
- },
  "26-105515": {
   "resume": "La ville de Dammarie-lès-Lys recherche un prestataire pour le nettoyage, l'entretien de certains de ses bâtiments et des prestations annexes. Durée, lots et montant non précisés dans l'avis.",
   "score": 4,
@@ -194,5 +145,33 @@
   "a_verifier": [],
   "hors_metier": false,
   "jour": "2026-12-07"
+ },
+ "26-120309": {
+  "resume": "Accord-cadre multiservices CMS-7 de l'EPMQB à Paris, pouvant couvrir nettoyage, espaces verts, informatique et gardiennage ; l'avis ne précise ni durée ni montant.",
+  "score": 2,
+  "a_verifier": [],
+  "hors_metier": false,
+  "jour": "2026-12-14"
+ },
+ "26-120247": {
+  "resume": "Prestations de nettoyage des locaux administratifs du Syctom à Paris ; l'avis ne précise ni durée, ni lots, ni montant.",
+  "score": 3,
+  "a_verifier": [],
+  "hors_metier": false,
+  "jour": "2026-12-14"
+ },
+ "26-119804": {
+  "resume": "Marchés de nettoyage et de surveillance-gardiennage de la SEMNA dans les Hauts-de-Seine (92), probablement allotis ; durée et montant non précisés.",
+  "score": 3,
+  "a_verifier": [],
+  "hors_metier": false,
+  "jour": "2026-12-14"
+ },
+ "26-119243": {
+  "resume": "Nettoyage, entretien et hygiène des bâtiments du Département de l'Essonne hors collèges, fournitures sanitaires et consommables incluses ; durée et montant non précisés.",
+  "score": 2,
+  "a_verifier": [],
+  "hors_metier": false,
+  "jour": "2026-12-14"
  }
 }
