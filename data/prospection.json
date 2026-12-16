@@ -1647,7 +1647,42 @@
   "055e71fa0da4a955ace231e7",
   "64bc80ace0cd0c89ebf89b0c",
   "f638264c58ad59e86a4cbd5e",
-  "7bf52b0fe3fe635ef8a35019"
+  "7bf52b0fe3fe635ef8a35019",
+  "9fe2fd6cb9be3deba1148178",
+  "26ed0f7e8930ae17e6d897b1",
+  "7ed0f0013c3a95d82b18a506",
+  "de63fd06826e01fd722e35d0",
+  "42eba6fb45f3fbd22cf4d1a0",
+  "8d931dc2848eed72f5c6af8e",
+  "ac2e00021ba4b28407982a0d",
+  "a1c40545e4ec6b37bce16e21",
+  "3442553e2031496a251bf641",
+  "ba0c354125b648ef0d060641",
+  "6b2b928d05848aa37e99328a",
+  "31c055f6426b6888677a362c",
+  "91958f75fbb64be60917781f",
+  "1a3d89b26ff8cff9bedab34b",
+  "4eb983bf807d22f8a7887229",
+  "0fc6992c30b0b663096ee1a9",
+  "d39b8f0057d5f5c9d616ce1b",
+  "33ed9db9e5b1dc39b7776a9e",
+  "2779912483aa8a095928a683",
+  "b424c913def9e295525f097d",
+  "32d80f1ad2658ce1d44abdc8",
+  "edb9de2ee85a0ba23289780b",
+  "996eb21f40080656310acef6",
+  "0499278587eb4506520a7b50",
+  "6d24aaf73f27f763c7c4f840",
+  "b97204813f648a05546987c1",
+  "70d5772de0b873f9cf0418fb",
+  "c3f171d50942755a9e78bacc",
+  "379d232487a51e6bd218bfa1",
+  "29684db8651f3a0e7ce27d35",
+  "449433808a37e86872aadefd",
+  "e29d53fbcc1c6018c852e62c",
+  "d5babf5f9884e7e2f14afde8",
+  "357ce5a26fccd036c3fba34b",
+  "a13ae7f1df378e8aad888837"
  ],
  "journal": [
   {
@@ -6240,6 +6275,115 @@
     "01a27cd2-ceb2-715f-b3e3-c40d07058872": [
      "plomberie-cvc",
      "77"
+    ]
+   },
+   "relances": 0
+  },
+  {
+   "date": "2026-12-16",
+   "envoyes": 20,
+   "ids": [
+    "01a28015-0d15-7a8c-9e79-ee67ddbc42ba",
+    "01a28015-0d5c-73dd-a1aa-ada0abd5a8e4",
+    "01a28015-0da3-70a0-96d4-a948e2c244e2",
+    "01a28015-0de6-70c5-9ead-3ba18c1da8cc",
+    "01a28015-0e33-776e-93f2-82ee0601b743",
+    "01a28015-0ec3-77b3-beb9-681cfc81fe79",
+    "01a28015-0f09-74be-a8de-6e83e3c2dfa5",
+    "01a28015-0f53-73b0-b805-c719d55cc27c",
+    "01a28015-0fa1-7860-a408-8aaf82a52dbe",
+    "01a28015-0fdf-7a00-9cb4-991c7db0a551",
+    "01a28015-23e8-750e-9954-77c08ac14dee",
+    "01a28015-242d-7987-8f30-297c4131f262",
+    "01a28015-2470-7061-8242-25a24ae8ba85",
+    "01a28015-24b4-79c6-a477-24678781ff42",
+    "01a28015-24f5-7baf-a94d-e51823b93db5",
+    "01a28015-2538-7af2-b748-1bffa9dc04b5",
+    "01a28015-2585-7dcc-a797-6ac2d09ca264",
+    "01a28015-25c9-7da8-a16d-29ee2335d53f",
+    "01a28015-2613-716c-ad60-d1f136251559",
+    "01a28015-265d-7bcb-aa65-4b2b89c9ef75"
+   ],
+   "suivi": {
+    "01a28015-0d15-7a8c-9e79-ee67ddbc42ba": [
+     "transport",
+     "94"
+    ],
+    "01a28015-0d5c-73dd-a1aa-ada0abd5a8e4": [
+     "informatique",
+     "93"
+    ],
+    "01a28015-0da3-70a0-96d4-a948e2c244e2": [
+     "informatique",
+     "13"
+    ],
+    "01a28015-0de6-70c5-9ead-3ba18c1da8cc": [
+     "plomberie-cvc",
+     "21"
+    ],
+    "01a28015-0e33-776e-93f2-82ee0601b743": [
+     "securite",
+     "971"
+    ],
+    "01a28015-0ec3-77b3-beb9-681cfc81fe79": [
+     "nettoyage",
+     "21"
+    ],
+    "01a28015-0f09-74be-a8de-6e83e3c2dfa5": [
+     "nettoyage",
+     "25"
+    ],
+    "01a28015-0f53-73b0-b805-c719d55cc27c": [
+     "transport",
+     "45"
+    ],
+    "01a28015-0fa1-7860-a408-8aaf82a52dbe": [
+     "informatique",
+     "21"
+    ],
+    "01a28015-0fdf-7a00-9cb4-991c7db0a551": [
+     "informatique",
+     "21"
+    ],
+    "01a28015-23e8-750e-9954-77c08ac14dee": [
+     "informatique",
+     "69"
+    ],
+    "01a28015-242d-7987-8f30-297c4131f262": [
+     "communication-web",
+     "13"
+    ],
+    "01a28015-2470-7061-8242-25a24ae8ba85": [
+     "formation",
+     "69"
+    ],
+    "01a28015-24b4-79c6-a477-24678781ff42": [
+     "menuiserie",
+     "91"
+    ],
+    "01a28015-24f5-7baf-a94d-e51823b93db5": [
+     "menuiserie",
+     "95"
+    ],
+    "01a28015-2538-7af2-b748-1bffa9dc04b5": [
+     "menuiserie",
+     "77"
+    ],
+    "01a28015-2585-7dcc-a797-6ac2d09ca264": [
+     "menuiserie",
+     "75"
+    ],
+    "01a28015-25c9-7da8-a16d-29ee2335d53f": [
+     "espaces-verts",
+     "56"
+    ],
+    "01a28015-2613-716c-ad60-d1f136251559": [
+     "espaces-verts",
+     "41"
+    ],
+    "01a28015-265d-7bcb-aa65-4b2b89c9ef75": [
+     "informatique",
+     "69"
     ]
    },
    "relances": 0
