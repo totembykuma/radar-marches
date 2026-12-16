@@ -1608,7 +1608,46 @@
   "0e75d5822a1241a1b2496ad6",
   "1f01af4486a6459dc4a52ce4",
   "10c5b3f5099b071609a83891",
-  "a506b11f22141a76b5a05aca"
+  "a506b11f22141a76b5a05aca",
+  "74e7ec48a10b6ff1c5df7f58",
+  "3a10f3bdd0aae5f98246c82c",
+  "e28862f406f56b20b75870d4",
+  "8c6508f48262ad3c4e3e35cb",
+  "ae13b51b434b9c5bd26eb121",
+  "d485b52b21760805e19c6b96",
+  "893f30c8fe2f4051d41f8568",
+  "0b94c97deac12dd50ee052a7",
+  "39f504ee89380c600ff19c13",
+  "eceb75ae5a9a8b49a436b850",
+  "f758bd891333a4322aee3bfb",
+  "c04859d195c5e2a600c8ebc9",
+  "3847ba93989d5944b25cb1e9",
+  "b61cce9c57353a3e4c4ca894",
+  "7ecce1aa0ede559ca51beec8",
+  "d4c08c5070f2e072c5eda1a5",
+  "a0caa68e4beaa1e9ff4016f8",
+  "3308e2b7d980c66d05f2a620",
+  "7d39694cbb05c3e82c41db3d",
+  "a122f6791472b1f3e5ca3cb8",
+  "db55e4dfabae9f6a3fca9436",
+  "5029520952c88ab5a6e36c14",
+  "c2828e399b7fc2df7b07ecd6",
+  "bfdc3d719f2b50ed126de41b",
+  "62f4d11fb9c42339b9e68614",
+  "a981943ff9af0da47922e2d5",
+  "087f4de62d35d21ec8423ff5",
+  "c817b23ef82a838d13270ebe",
+  "ca1740d5c2c2d614638a0142",
+  "cc74a27e54cc7f075c621216",
+  "a475109da8b2153abbe3b393",
+  "33094b6b13c748e4a675ed14",
+  "015ecc9cbc0d80dd34ee79c7",
+  "5914c84977c1fe3910e7ba89",
+  "1682e79591d5c33ed308f378",
+  "055e71fa0da4a955ace231e7",
+  "64bc80ace0cd0c89ebf89b0c",
+  "f638264c58ad59e86a4cbd5e",
+  "7bf52b0fe3fe635ef8a35019"
  ],
  "journal": [
   {
@@ -5689,7 +5728,8 @@
      "67"
     ]
    },
-   "relances": 0
+   "relances": 0,
+   "relance_faite": true
   },
   {
    "date": "2026-12-09",
@@ -5798,7 +5838,8 @@
      "63"
     ]
    },
-   "relances": 0
+   "relances": 0,
+   "relance_faite": true
   },
   {
    "date": "2026-12-11",
@@ -5907,7 +5948,8 @@
      "974"
     ]
    },
-   "relances": 0
+   "relances": 0,
+   "relance_faite": true
   },
   {
    "date": "2026-12-12",
@@ -6089,6 +6131,115 @@
     "01a267b8-30d1-714c-9900-165e780722f1": [
      "plomberie-cvc",
      "91"
+    ]
+   },
+   "relances": 0
+  },
+  {
+   "date": "2026-12-16",
+   "envoyes": 20,
+   "ids": [
+    "01a27cd2-b5cc-7ce1-baf0-8038d2a179a8",
+    "01a27cd2-b611-776a-8401-dfabfced002c",
+    "01a27cd2-b65b-75cf-8470-388ad8908828",
+    "01a27cd2-b6a4-7173-9d0d-04da0396c4f9",
+    "01a27cd2-b6e7-7406-9303-6b3bbc64a9e3",
+    "01a27cd2-b72e-7593-b5c0-2e3a4a76324a",
+    "01a27cd2-b773-77fd-8b76-5c2b245a6628",
+    "01a27cd2-b7c3-7cee-b999-016c2ac68daf",
+    "01a27cd2-b808-7cbc-9686-3d08b10fcea6",
+    "01a27cd2-b849-72d1-acba-fa358f83001f",
+    "01a27cd2-cc40-7468-b5f2-3fb8bdfd0a3b",
+    "01a27cd2-cc8a-7b16-a8d2-b1bb4cd1a7c9",
+    "01a27cd2-ccce-7ad7-b11c-05600e71769f",
+    "01a27cd2-cd12-71c9-b2ad-45024dae342c",
+    "01a27cd2-cd56-78a4-a3bd-0dc50f2942fe",
+    "01a27cd2-cd98-776c-907f-094aeab4d953",
+    "01a27cd2-cddc-7f0b-a585-000884e068cb",
+    "01a27cd2-ce25-7339-874b-5704462ea335",
+    "01a27cd2-ce68-7410-a5db-44114fb4a99f",
+    "01a27cd2-ceb2-715f-b3e3-c40d07058872"
+   ],
+   "suivi": {
+    "01a27cd2-b5cc-7ce1-baf0-8038d2a179a8": [
+     "restauration",
+     "13"
+    ],
+    "01a27cd2-b611-776a-8401-dfabfced002c": [
+     "nettoyage",
+     "56"
+    ],
+    "01a27cd2-b65b-75cf-8470-388ad8908828": [
+     "electricite",
+     "975"
+    ],
+    "01a27cd2-b6a4-7173-9d0d-04da0396c4f9": [
+     "electricite",
+     "975"
+    ],
+    "01a27cd2-b6e7-7406-9303-6b3bbc64a9e3": [
+     "electricite",
+     "975"
+    ],
+    "01a27cd2-b72e-7593-b5c0-2e3a4a76324a": [
+     "espaces-verts",
+     "69"
+    ],
+    "01a27cd2-b773-77fd-8b76-5c2b245a6628": [
+     "nettoyage",
+     "75"
+    ],
+    "01a27cd2-b7c3-7cee-b999-016c2ac68daf": [
+     "restauration",
+     "76"
+    ],
+    "01a27cd2-b808-7cbc-9686-3d08b10fcea6": [
+     "espaces-verts",
+     "37"
+    ],
+    "01a27cd2-b849-72d1-acba-fa358f83001f": [
+     "securite",
+     "94"
+    ],
+    "01a27cd2-cc40-7468-b5f2-3fb8bdfd0a3b": [
+     "formation",
+     "75"
+    ],
+    "01a27cd2-cc8a-7b16-a8d2-b1bb4cd1a7c9": [
+     "restauration",
+     "66"
+    ],
+    "01a27cd2-ccce-7ad7-b11c-05600e71769f": [
+     "maconnerie-gros-oeuvre",
+     "69"
+    ],
+    "01a27cd2-cd12-71c9-b2ad-45024dae342c": [
+     "restauration",
+     "56"
+    ],
+    "01a27cd2-cd56-78a4-a3bd-0dc50f2942fe": [
+     "informatique",
+     "13"
+    ],
+    "01a27cd2-cd98-776c-907f-094aeab4d953": [
+     "informatique",
+     "67"
+    ],
+    "01a27cd2-cddc-7f0b-a585-000884e068cb": [
+     "plomberie-cvc",
+     "60"
+    ],
+    "01a27cd2-ce25-7339-874b-5704462ea335": [
+     "plomberie-cvc",
+     "78"
+    ],
+    "01a27cd2-ce68-7410-a5db-44114fb4a99f": [
+     "plomberie-cvc",
+     "78"
+    ],
+    "01a27cd2-ceb2-715f-b3e3-c40d07058872": [
+     "plomberie-cvc",
+     "77"
     ]
    },
    "relances": 0
