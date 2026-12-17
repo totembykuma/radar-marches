@@ -1682,7 +1682,44 @@
   "e29d53fbcc1c6018c852e62c",
   "d5babf5f9884e7e2f14afde8",
   "357ce5a26fccd036c3fba34b",
-  "a13ae7f1df378e8aad888837"
+  "a13ae7f1df378e8aad888837",
+  "a40e7190d2824b3c3082eb9c",
+  "5c81418a7ef3516c6dcd3c65",
+  "102f53effc2d73592e7a2e38",
+  "c45efee5bb34df84546e1565",
+  "ed9b28825d755db7fc1ae014",
+  "be663feeb4c6a89b59e6f3bb",
+  "b5ab7ed0719a3b1b1077fa76",
+  "50c4caa260327961f0032b2a",
+  "73486624152b297ddf0ffe3b",
+  "f62dd5db23556d5fe193ea79",
+  "c70152e2efba635d676762ab",
+  "5713beec7447cde42b9033a8",
+  "bf19bf2ca29ca6dc1c1650d3",
+  "525b7433453dc5db402b19fe",
+  "09faa60d6b53c2e03a67e6a9",
+  "24a70193e5f0ddfd02ae76b9",
+  "6eba896a631cea691b232187",
+  "aa83470d3b13f890f0c60e10",
+  "2735744f37e57a77eb4cacf6",
+  "d8f0d3ef78062527864d4f79",
+  "46b8acd3aee1af0a55c3d11d",
+  "42cc4d7563c230bfb2d45875",
+  "0876ea82999e18f73370d9fb",
+  "6bc0da63908e80322958ddac",
+  "a708f8dd456b2a8bdfeeb0a1",
+  "44cabcb5f1a7358ff0404b2b",
+  "ce7214ef814d5633390b966a",
+  "6d56e06f6a30032a9870ec11",
+  "649b194be09b3198b6ee3378",
+  "cbba6c5d3ce69e40e5355da3",
+  "a9c66d0a30a83a6cef78609b",
+  "169fcbffaad6b43d0372f2fb",
+  "279ad2231080463a6fd693f8",
+  "ae776699aca48b0475bf9738",
+  "6ffd626c0ce6dcb6986d202f",
+  "5a6b8d45b17a4b7d6ac898db",
+  "3ba4e977ef8441b89e5c65a0"
  ],
  "journal": [
   {
@@ -6168,7 +6205,8 @@
      "91"
     ]
    },
-   "relances": 0
+   "relances": 0,
+   "relance_faite": true
   },
   {
    "date": "2026-12-16",
@@ -6384,6 +6422,115 @@
     "01a28015-265d-7bcb-aa65-4b2b89c9ef75": [
      "informatique",
      "69"
+    ]
+   },
+   "relances": 0
+  },
+  {
+   "date": "2026-12-17",
+   "envoyes": 20,
+   "ids": [
+    "01a2846e-a985-7e5c-9f41-aff4f8e40bd5",
+    "01a2846e-aa00-77d9-8d10-2284def8960c",
+    "01a2846e-aa65-733e-aeff-cd7be6ebbcfa",
+    "01a2846e-aacb-71b7-b967-fc3866a19b14",
+    "01a2846e-ab3a-7f2c-a095-1cb28542b4fd",
+    "01a2846e-aba0-7c72-b008-88a688a88729",
+    "01a2846e-ac13-7dd2-be86-48a144a4071c",
+    "01a2846e-ac8b-76e7-9a92-b00e1cbbfa86",
+    "01a2846e-acfa-7dcf-8717-f3330aa84d02",
+    "01a2846e-ad71-70d0-9e18-2ad31b52db0a",
+    "01a2846e-ade4-7c18-9cb0-dab7a1f92a5f",
+    "01a2846e-ae57-7aa4-955c-fe5e5e77f599",
+    "01a2846e-aec5-7919-a84d-93cbeae73bb2",
+    "01a2846e-af2c-7e25-a23a-017bcf272e45",
+    "01a2846e-af9b-7195-840c-56051bc61159",
+    "01a2846e-b00f-743c-8e88-cc79b8681d0f",
+    "01a2846e-b081-77cd-b343-9d1793a7650f",
+    "01a2846e-b0eb-7436-85d2-d13403c09ab7",
+    "01a2846e-b166-7a2e-bad9-b0c52254569e",
+    "01a2846e-b1da-7e95-a526-b7b6ed9a3e17"
+   ],
+   "suivi": {
+    "01a2846e-a985-7e5c-9f41-aff4f8e40bd5": [
+     "nettoyage",
+     "07"
+    ],
+    "01a2846e-aa00-77d9-8d10-2284def8960c": [
+     "nettoyage",
+     "07"
+    ],
+    "01a2846e-aa65-733e-aeff-cd7be6ebbcfa": [
+     "nettoyage",
+     "07"
+    ],
+    "01a2846e-aacb-71b7-b967-fc3866a19b14": [
+     "electricite",
+     "94"
+    ],
+    "01a2846e-ab3a-7f2c-a095-1cb28542b4fd": [
+     "electricite",
+     "17"
+    ],
+    "01a2846e-aba0-7c72-b008-88a688a88729": [
+     "nettoyage",
+     "68"
+    ],
+    "01a2846e-ac13-7dd2-be86-48a144a4071c": [
+     "nettoyage",
+     "68"
+    ],
+    "01a2846e-ac8b-76e7-9a92-b00e1cbbfa86": [
+     "transport",
+     "06"
+    ],
+    "01a2846e-acfa-7dcf-8717-f3330aa84d02": [
+     "espaces-verts",
+     "78"
+    ],
+    "01a2846e-ad71-70d0-9e18-2ad31b52db0a": [
+     "espaces-verts",
+     "78"
+    ],
+    "01a2846e-ade4-7c18-9cb0-dab7a1f92a5f": [
+     "formation",
+     "33"
+    ],
+    "01a2846e-ae57-7aa4-955c-fe5e5e77f599": [
+     "formation",
+     "33"
+    ],
+    "01a2846e-aec5-7919-a84d-93cbeae73bb2": [
+     "formation",
+     "86"
+    ],
+    "01a2846e-af2c-7e25-a23a-017bcf272e45": [
+     "electricite",
+     "12"
+    ],
+    "01a2846e-af9b-7195-840c-56051bc61159": [
+     "informatique",
+     "75"
+    ],
+    "01a2846e-b00f-743c-8e88-cc79b8681d0f": [
+     "nettoyage",
+     "94"
+    ],
+    "01a2846e-b081-77cd-b343-9d1793a7650f": [
+     "communication-web",
+     "77"
+    ],
+    "01a2846e-b0eb-7436-85d2-d13403c09ab7": [
+     "nettoyage",
+     "69"
+    ],
+    "01a2846e-b166-7a2e-bad9-b0c52254569e": [
+     "nettoyage",
+     "06"
+    ],
+    "01a2846e-b1da-7e95-a526-b7b6ed9a3e17": [
+     "nettoyage",
+     "06"
     ]
    },
    "relances": 0
