@@ -1,11 +1,4 @@
 {
- "26-105515": {
-  "resume": "La ville de Dammarie-lès-Lys recherche un prestataire pour le nettoyage, l'entretien de certains de ses bâtiments et des prestations annexes. Durée, lots et montant non précisés dans l'avis.",
-  "score": 4,
-  "a_verifier": [],
-  "hors_metier": false,
-  "jour": "2026-11-02"
- },
  "26-108209": {
   "resume": "Désinfection par bio-décontamination du laboratoire L3 de l'ANSM, sur les sites des départements 93, 75 et 34. Durée et montant non précisés.",
   "score": 2,
@@ -194,5 +187,12 @@
   "a_verifier": [],
   "hors_metier": false,
   "jour": "2026-12-17"
+ },
+ "26-121693": {
+  "resume": "La commune de Bois-Colombes (92) recherche un prestataire pour le nettoyage de ses bâtiments communaux. Durée, lots et montant non précisés dans l'avis.",
+  "score": 4,
+  "a_verifier": [],
+  "hors_metier": false,
+  "jour": "2026-12-18"
  }
 }
