@@ -1754,7 +1754,44 @@
   "8ad1a193ea42683d2566cbe9",
   "8381dd3f3471e51c1ee24228",
   "8f3c6c897f205ddf0e4645c1",
-  "9370c184eab7923464076da7"
+  "9370c184eab7923464076da7",
+  "dae33d52668262a2ba335bb9",
+  "e8fd8d9fbb945a3e85742154",
+  "525af52ebd7f8bae87905423",
+  "3588268d6b49fd457dab8332",
+  "8555f7baf4a6d2ffeff038b3",
+  "357ea872f1bf472c6d856667",
+  "9e6953407eedf93c5f1a5256",
+  "16047b2d704195333b0c8ffe",
+  "201bc2914615ba0707669ead",
+  "0812b5e257e9bc5e6587f030",
+  "7c560d2433388fdc19740402",
+  "99527e02b51573e79520e3e1",
+  "7c70d94fa24e6665002551e9",
+  "5c46045ae1b00472696ca671",
+  "04804f1b97ebe3b4aa8d9959",
+  "940fc67d2ab30285167b930c",
+  "a18241f5a9483f6eba671463",
+  "b2fb656ff58da3d1afe33d9e",
+  "6fe3ecb09a2b99523c111b41",
+  "30ff887e20973fb069bf78ef",
+  "546a1510476e141def8b7060",
+  "7829538851f596a5c1e6cd68",
+  "ecf5e3f8295e445829ba6aac",
+  "b82437b980b508019023a850",
+  "8dc06b81a1fefc17abdbfa3e",
+  "19175724d6a095241ee99dfa",
+  "31b875190b1a099036db7673",
+  "1672df78cde10ea3593ae5aa",
+  "6d57409821a2820a691933cc",
+  "4776deed0f9d52be51b35f7f",
+  "0955b4066944b3f4734e6fd6",
+  "ed7ddbacfc36ae0e3dd5df7f",
+  "6d2a84ed0b5391acd927e3cc",
+  "2d12666d7be3ea9318d77bed",
+  "7b09580579c9e1554043d938",
+  "8064c5aa0c8c27ff5fbdd7f8",
+  "70abaff2bdb330fc289dc37e"
  ],
  "journal": [
   {
@@ -6350,7 +6387,8 @@
      "77"
     ]
    },
-   "relances": 0
+   "relances": 0,
+   "relance_faite": true
   },
   {
    "date": "2026-12-16",
@@ -6459,7 +6497,8 @@
      "69"
     ]
    },
-   "relances": 0
+   "relances": 0,
+   "relance_faite": true
   },
   {
    "date": "2026-12-17",
@@ -6568,7 +6607,8 @@
      "06"
     ]
    },
-   "relances": 0
+   "relances": 0,
+   "relance_faite": true
   },
   {
    "date": "2026-12-18",
@@ -6675,6 +6715,115 @@
     "01a28987-55a0-7aec-9066-29f0b3389bed": [
      "communication-web",
      "83"
+    ]
+   },
+   "relances": 0
+  },
+  {
+   "date": "2026-12-22",
+   "envoyes": 20,
+   "ids": [
+    "01a29e55-1482-726e-aa8b-19cb6957f333",
+    "01a29e55-151d-704b-80aa-2c001a36db7b",
+    "01a29e55-15a6-7538-bc2d-6f5b828c79e5",
+    "01a29e55-1639-7ac4-85c6-ca0d4511005b",
+    "01a29e55-16c8-7bfa-94c7-9fa3676aa246",
+    "01a29e55-176d-7431-aff6-f77b91b2d113",
+    "01a29e55-17f2-76b8-bb71-8dfca09bda8e",
+    "01a29e55-1880-7e30-a01f-fe176090a1ce",
+    "01a29e55-1921-79d1-aabe-e7fb27337d67",
+    "01a29e55-19b2-7027-8865-8da832e8f7da",
+    "01a29e55-1a3b-7d35-a59c-b37caa041da6",
+    "01a29e55-1acb-7ce0-90db-b6d6d73e2852",
+    "01a29e55-1b59-7a64-9cd6-bf69ec3f52f2",
+    "01a29e55-1be8-7de6-8d56-179c56e4af01",
+    "01a29e55-1c84-7249-9d1f-b5c5f2ff1356",
+    "01a29e55-1d4a-78b4-9acd-ac6eec0589eb",
+    "01a29e55-1de9-7570-9800-d5f3837412a5",
+    "01a29e55-1e8a-74b4-8afd-cafbc521498b",
+    "01a29e55-1f19-7979-9b44-c0125acb1906",
+    "01a29e55-1fac-7502-ad8c-a9ace63b853e"
+   ],
+   "suivi": {
+    "01a29e55-1482-726e-aa8b-19cb6957f333": [
+     "informatique",
+     "56"
+    ],
+    "01a29e55-151d-704b-80aa-2c001a36db7b": [
+     "electricite",
+     "92"
+    ],
+    "01a29e55-15a6-7538-bc2d-6f5b828c79e5": [
+     "electricite",
+     "37"
+    ],
+    "01a29e55-1639-7ac4-85c6-ca0d4511005b": [
+     "communication-web",
+     "34"
+    ],
+    "01a29e55-16c8-7bfa-94c7-9fa3676aa246": [
+     "nettoyage",
+     "93"
+    ],
+    "01a29e55-176d-7431-aff6-f77b91b2d113": [
+     "informatique",
+     "13"
+    ],
+    "01a29e55-17f2-76b8-bb71-8dfca09bda8e": [
+     "restauration",
+     "43"
+    ],
+    "01a29e55-1880-7e30-a01f-fe176090a1ce": [
+     "informatique",
+     "92"
+    ],
+    "01a29e55-1921-79d1-aabe-e7fb27337d67": [
+     "formation",
+     "69"
+    ],
+    "01a29e55-19b2-7027-8865-8da832e8f7da": [
+     "peinture",
+     "34"
+    ],
+    "01a29e55-1a3b-7d35-a59c-b37caa041da6": [
+     "peinture",
+     "34"
+    ],
+    "01a29e55-1acb-7ce0-90db-b6d6d73e2852": [
+     "peinture",
+     "13"
+    ],
+    "01a29e55-1b59-7a64-9cd6-bf69ec3f52f2": [
+     "peinture",
+     "34"
+    ],
+    "01a29e55-1be8-7de6-8d56-179c56e4af01": [
+     "peinture",
+     "13"
+    ],
+    "01a29e55-1c84-7249-9d1f-b5c5f2ff1356": [
+     "peinture",
+     "34"
+    ],
+    "01a29e55-1d4a-78b4-9acd-ac6eec0589eb": [
+     "peinture",
+     "34"
+    ],
+    "01a29e55-1de9-7570-9800-d5f3837412a5": [
+     "peinture",
+     "34"
+    ],
+    "01a29e55-1e8a-74b4-8afd-cafbc521498b": [
+     "peinture",
+     "34"
+    ],
+    "01a29e55-1f19-7979-9b44-c0125acb1906": [
+     "peinture",
+     "34"
+    ],
+    "01a29e55-1fac-7502-ad8c-a9ace63b853e": [
+     "peinture",
+     "34"
     ]
    },
    "relances": 0
