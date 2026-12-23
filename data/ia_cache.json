@@ -1,11 +1,4 @@
 {
- "26-108209": {
-  "resume": "Désinfection par bio-décontamination du laboratoire L3 de l'ANSM, sur les sites des départements 93, 75 et 34. Durée et montant non précisés.",
-  "score": 2,
-  "a_verifier": [],
-  "hors_metier": false,
-  "jour": "2026-11-06"
- },
  "26-108503": {
   "resume": "Entretien ménager des bureaux pour Vallée Sud Habitat dans les Hauts-de-Seine. Durée, montant et découpage en lots non précisés dans l'avis.",
   "score": 4,
@@ -201,5 +194,12 @@
   "a_verifier": [],
   "hors_metier": false,
   "jour": "2026-12-21"
+ },
+ "26-124017": {
+  "resume": "Prestations de nettoyage et d'entretien des locaux de l'ENSCI – Les Ateliers, à Paris (75). Aucune durée ni montant précisé dans l'avis.",
+  "score": 4,
+  "a_verifier": [],
+  "hors_metier": false,
+  "jour": "2026-12-23"
  }
 }
