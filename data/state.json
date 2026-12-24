@@ -152,7 +152,9 @@
   "000bfc39-7983-47ca-bc1c-ec074b320429",
   "36016e08-80a2-40c0-92ec-14519f467da0",
   "16be340e-0a01-472d-8f34-263054886ba2",
-  "ba199638-f59d-4893-9ea4-bfc9c0544f10"
+  "ba199638-f59d-4893-9ea4-bfc9c0544f10",
+  "e2a3b220-2f71-443d-a9f7-6828c15a42c8",
+  "1dc0a654-5d07-47fc-8094-9b0fc1489c11"
  ],
  "reponses_auteurs": {
   "8f6bebb7e6f521f17e05a969": 2
@@ -188,6 +190,14 @@
   {
    "date": "2026-11-25",
    "action": "desinscrit"
+  },
+  {
+   "date": "2026-12-24",
+   "action": "transmis"
+  },
+  {
+   "date": "2026-12-24",
+   "action": "transmis"
   }
  ],
  "ia_usage": {
@@ -202,9 +212,9 @@
    "cout_usd": 0.0038
   },
   "2026-12": {
-   "entree": 6217,
-   "sortie": 7019,
-   "cout_usd": 0.0041
+   "entree": 9596,
+   "sortie": 8457,
+   "cout_usd": 0.005156
   }
  },
  "rien_de_neuf": {
