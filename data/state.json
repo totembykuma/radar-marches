@@ -134,7 +134,10 @@
   "58cadc2b1d19872f",
   "b20529fc413962df"
  ],
- "compte_vus": [],
+ "compte_vus": [
+  "7c8b7577-58c6-418a-8b43-52ff147954fd",
+  "a9d10a60-0d34-490f-868a-1cd089373124"
+ ],
  "premier_client_payant": "2026-10-16",
  "invitation_compte": [
   "b813ff5fe254519d",
