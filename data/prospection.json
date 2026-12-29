@@ -1937,7 +1937,43 @@
   "f8f192ce03ed854d5c4b58a8",
   "a5c5c65ca921588332fd77ce",
   "f73010c3ca02b921b2bd9e3a",
-  "63fc60a4f8bdc84a78fcd42e"
+  "63fc60a4f8bdc84a78fcd42e",
+  "8cfae3dfc7153aa9ffc482f7",
+  "9d870d0d495e42c9c68dee34",
+  "ae06f1d22750536fa4264546",
+  "9a8523384174a58431d8a4f9",
+  "dade83b2e7c0bcd6d6c4bf36",
+  "ee353534f592e6de43883fb7",
+  "addb89fdb0f6e85a8029619a",
+  "1dc198e7580b10bb73458b24",
+  "49a885e099d977f57a1e62ec",
+  "ab6a12e1a7a21e1a48182be6",
+  "a0e830204a069cf7050b3ef9",
+  "4fb5f5deb349b43e5d5d698a",
+  "e072c7c88674c88c0d582d30",
+  "457bf5d0f670a97af70f46c4",
+  "a2a49a852d21b164c7f2fffe",
+  "5fcab0dd2dc9ac67317d04f9",
+  "d7971ff1724e060da9754a4f",
+  "ecf397c033d42c93fadb2d52",
+  "fdacc44905c6d59afc01d223",
+  "f0fc8fe6435454b3c3b1fb9e",
+  "398872f09786d59fbf1646d4",
+  "d7ecaf6e9b37a0436a65e5dd",
+  "7422f839c4188a8174d76787",
+  "e137358a28e8d0a08bfd37c5",
+  "7b97a2337d28272ffb70c028",
+  "4eba7071ca6b0a954ef6da31",
+  "22e68bf719cc063a8c8d8c2e",
+  "74f29eab3d9dc24ed02c3c58",
+  "ed499a8ca44c8dd55c5d4b88",
+  "fbbce890adc153cbee7b6775",
+  "b93a374b340ac7ea09e0a7bd",
+  "7e76deb162c30e42e860ccb3",
+  "94d9d35dafe1a821bfb7da0c",
+  "0542a49f9fee81871608037e",
+  "e5833ff8cca05b0cfdaa1053",
+  "38499b72db7d05976eb98d5d"
  ],
  "journal": [
   {
@@ -6973,7 +7009,8 @@
      "34"
     ]
    },
-   "relances": 0
+   "relances": 0,
+   "relance_faite": true
   },
   {
    "date": "2026-12-23",
@@ -7082,7 +7119,8 @@
      "46"
     ]
    },
-   "relances": 0
+   "relances": 0,
+   "relance_faite": true
   },
   {
    "date": "2026-12-24",
@@ -7191,7 +7229,8 @@
      "38"
     ]
    },
-   "relances": 0
+   "relances": 0,
+   "relance_faite": true
   },
   {
    "date": "2026-12-25",
@@ -7373,6 +7412,115 @@
     "01a2adbe-3417-7cb2-8e18-1a0e20ad34e8": [
      "voirie-vrd",
      "30"
+    ]
+   },
+   "relances": 0
+  },
+  {
+   "date": "2026-12-29",
+   "envoyes": 20,
+   "ids": [
+    "01a2c286-192c-70a7-9c44-1867f34e7dd5",
+    "01a2c286-19a4-7e10-8b59-b2c6954699fd",
+    "01a2c286-1a1a-7d11-8037-ae2270717ad2",
+    "01a2c286-1a8f-763a-a4da-7f390d9a6479",
+    "01a2c286-1b16-78f4-a9c1-73b5d9050477",
+    "01a2c286-1b91-7304-aa8f-34d464daef16",
+    "01a2c286-1c10-7913-8042-034b7337d9e4",
+    "01a2c286-1c8b-72f4-901e-af79e6f95be7",
+    "01a2c286-1d07-7ef7-851a-a61bd575241c",
+    "01a2c286-1d80-705b-b979-129ba96749e8",
+    "01a2c286-1df2-7e28-91e5-54b5adeb5963",
+    "01a2c286-1e6c-784d-ad72-a1fdad190adf",
+    "01a2c286-1ef0-79a0-b827-2b812533d524",
+    "01a2c286-1f74-7928-9075-2430ee456070",
+    "01a2c286-1ff4-770d-b9ea-dafe619c4e3f",
+    "01a2c286-2075-7663-b614-f5504790cde4",
+    "01a2c286-20ef-75af-92b1-b3f58aa7e203",
+    "01a2c286-2165-74f8-90d2-3cf4d969f273",
+    "01a2c286-21d7-7500-8611-e69597da315a",
+    "01a2c286-224f-759d-9654-dd719bb335d2"
+   ],
+   "suivi": {
+    "01a2c286-192c-70a7-9c44-1867f34e7dd5": [
+     "formation",
+     "31"
+    ],
+    "01a2c286-19a4-7e10-8b59-b2c6954699fd": [
+     "electricite",
+     "95"
+    ],
+    "01a2c286-1a1a-7d11-8037-ae2270717ad2": [
+     "electricite",
+     "95"
+    ],
+    "01a2c286-1a8f-763a-a4da-7f390d9a6479": [
+     "communication-web",
+     "69"
+    ],
+    "01a2c286-1b16-78f4-a9c1-73b5d9050477": [
+     "electricite",
+     "971"
+    ],
+    "01a2c286-1b91-7304-aa8f-34d464daef16": [
+     "espaces-verts",
+     "47"
+    ],
+    "01a2c286-1c10-7913-8042-034b7337d9e4": [
+     "espaces-verts",
+     "47"
+    ],
+    "01a2c286-1c8b-72f4-901e-af79e6f95be7": [
+     "espaces-verts",
+     "33"
+    ],
+    "01a2c286-1d07-7ef7-851a-a61bd575241c": [
+     "restauration",
+     "94"
+    ],
+    "01a2c286-1d80-705b-b979-129ba96749e8": [
+     "electricite",
+     "33"
+    ],
+    "01a2c286-1df2-7e28-91e5-54b5adeb5963": [
+     "electricite",
+     "33"
+    ],
+    "01a2c286-1e6c-784d-ad72-a1fdad190adf": [
+     "menuiserie",
+     "75"
+    ],
+    "01a2c286-1ef0-79a0-b827-2b812533d524": [
+     "nettoyage",
+     "75"
+    ],
+    "01a2c286-1f74-7928-9075-2430ee456070": [
+     "nettoyage",
+     "62"
+    ],
+    "01a2c286-1ff4-770d-b9ea-dafe619c4e3f": [
+     "voirie-vrd",
+     "95"
+    ],
+    "01a2c286-2075-7663-b614-f5504790cde4": [
+     "informatique",
+     "95"
+    ],
+    "01a2c286-20ef-75af-92b1-b3f58aa7e203": [
+     "espaces-verts",
+     "94"
+    ],
+    "01a2c286-2165-74f8-90d2-3cf4d969f273": [
+     "peinture",
+     "08"
+    ],
+    "01a2c286-21d7-7500-8611-e69597da315a": [
+     "peinture",
+     "08"
+    ],
+    "01a2c286-224f-759d-9654-dd719bb335d2": [
+     "peinture",
+     "08"
     ]
    },
    "relances": 0
