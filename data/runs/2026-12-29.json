@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-29T12:36+00:00",
+ "erreurs": [
+  "alertes clients reportées à demain : seulement 506 avis récupérés contre 1640 d'habitude (collecte incomplète ?)"
+ ],
+ "avis_recuperes": 506,
+ "avis_metiers": 180,
+ "essais_refuses": 0,
+ "abonnes": 0,
+ "comptes": {
+  "comptes": 3,
+  "relies": 2,
+  "modifies": 0,
+  "criteres_importes": 0
+ },
+ "invitations_compte": 0,
+ "marches_de_depart": 0,
+ "liens_espace_client": 0,
+ "fiches_acheteur": 0,
+ "collecte_anormale": "seulement 506 avis récupérés contre 1640 d'habitude (collecte incomplète ?)",
+ "emails_envoyes": 0,
+ "rappels_favoris": 0,
+ "abonnes_sans_nouveaute": 2,
+ "entreprises_lauréates": 6000,
+ "pages_site": 7668,
+ "alerte_gratuite": {
+  "inscrits": 0,
+  "desinscrits": 0,
+  "envoyes": 0
+ },
+ "emails_gratuits": 0
+}
