@@ -2073,7 +2073,42 @@
   "2108be4ef1c91882cc4d701a",
   "2832dd90db7e9ba008911208",
   "5c61c8610e0bee9921e87dd7",
-  "be76409798e76eee8cc9fa07"
+  "be76409798e76eee8cc9fa07",
+  "87356760116b624be2b295c7",
+  "a23e59c282ffaf0babd56dae",
+  "a559edf1a9a09c3237abd769",
+  "7aa44a5bab5bebe03dfef7d8",
+  "8878dd64d3d3ee5e8aeb952a",
+  "e914949a5e3a71223ae10750",
+  "d19984b945c953a4d37c78b5",
+  "deff847b7940569d98c7ed8b",
+  "036b47a7e404906c9b591337",
+  "1bb8413fabd7616945746460",
+  "e4b8f7fe2ec68969ce846dc0",
+  "b9478a9cbf88d8d8a90d28b7",
+  "e4c58680118b4609a5c3cade",
+  "54384071930c406f0f73d61e",
+  "a92e50a254749f49bc27dec5",
+  "367c5e9050e51fbf764c13ab",
+  "bf24ffdf1092c255dd484b97",
+  "92352f232216e2969455164d",
+  "bfabbee1858252e1fefeba1c",
+  "d6056f2218a36538485fd5dd",
+  "618b6354b273df5a5e8e6f9b",
+  "edf5730fcb4795e7e1f6de0d",
+  "165e7a591c2feba9443b45c7",
+  "5f80d03a3341621923d09484",
+  "f7075346f9a61e2a2b5ee075",
+  "43a741c339fb9a0edd6bb16f",
+  "aa6b4e29b88e7802d2c17029",
+  "9013cb14ae82ac8572c92636",
+  "5c274f334e97621f39d7a27e",
+  "fe4c8cce610e33f9b984c096",
+  "42a5c97472ff367cf37bfc0e",
+  "2fd48604f28583bf338b88b6",
+  "f8bd74fb617d2d12ce650037",
+  "4080f2554cc08e56eb463ce1",
+  "bfe9a80665336b7d81b6ce26"
  ],
  "journal": [
   {
@@ -7915,6 +7950,105 @@
     "01a2ccc3-f125-7788-be12-f05ec883e3ad": [
      "peinture",
      "26"
+    ]
+   },
+   "relances": 0
+  },
+  {
+   "date": "2027-01-01",
+   "envoyes": 18,
+   "ids": [
+    "01a2d1fb-b0f4-76e2-b5c9-a49df4b2277a",
+    "01a2d1fb-b17a-7f25-87d3-864661d27f28",
+    "01a2d1fb-b1e4-79a6-9b1d-acb9259f348a",
+    "01a2d1fb-b24d-7003-bf5e-feca66ba3055",
+    "01a2d1fb-b2ba-7d5c-a8b6-673039eda972",
+    "01a2d1fb-b32a-7bf5-93ca-be4bea490700",
+    "01a2d1fb-b38f-72bc-a9a5-4913b9c40ed2",
+    "01a2d1fb-b3f6-74d6-91ae-0de3d9f7a664",
+    "01a2d1fb-b463-798b-8c49-1df282e74030",
+    "01a2d1fb-b4d4-76f6-a34b-e9d98ced6ecf",
+    "01a2d1fb-b54a-74e3-9ef0-df62638ecf2d",
+    "01a2d1fb-b5b0-7eb2-843a-c30dea1092bc",
+    "01a2d1fb-b615-756c-bb52-b33c3b87dde4",
+    "01a2d1fb-b67a-7379-b93d-174491d56671",
+    "01a2d1fb-b711-7c7d-b6aa-e1a33196c589",
+    "01a2d1fb-b77d-702a-8051-2ac51b202619",
+    "01a2d1fb-b7e1-7067-901c-0f5a87d72eb8",
+    "01a2d1fb-b851-7990-a2bf-28965073af59"
+   ],
+   "suivi": {
+    "01a2d1fb-b0f4-76e2-b5c9-a49df4b2277a": [
+     "informatique",
+     "92"
+    ],
+    "01a2d1fb-b17a-7f25-87d3-864661d27f28": [
+     "informatique",
+     "75"
+    ],
+    "01a2d1fb-b1e4-79a6-9b1d-acb9259f348a": [
+     "informatique",
+     "11"
+    ],
+    "01a2d1fb-b24d-7003-bf5e-feca66ba3055": [
+     "espaces-verts",
+     "94"
+    ],
+    "01a2d1fb-b2ba-7d5c-a8b6-673039eda972": [
+     "espaces-verts",
+     "29"
+    ],
+    "01a2d1fb-b32a-7bf5-93ca-be4bea490700": [
+     "espaces-verts",
+     "29"
+    ],
+    "01a2d1fb-b38f-72bc-a9a5-4913b9c40ed2": [
+     "espaces-verts",
+     "29"
+    ],
+    "01a2d1fb-b3f6-74d6-91ae-0de3d9f7a664": [
+     "espaces-verts",
+     "62"
+    ],
+    "01a2d1fb-b463-798b-8c49-1df282e74030": [
+     "espaces-verts",
+     "59"
+    ],
+    "01a2d1fb-b4d4-76f6-a34b-e9d98ced6ecf": [
+     "plomberie-cvc",
+     "92"
+    ],
+    "01a2d1fb-b54a-74e3-9ef0-df62638ecf2d": [
+     "communication-web",
+     "38"
+    ],
+    "01a2d1fb-b5b0-7eb2-843a-c30dea1092bc": [
+     "nettoyage",
+     "57"
+    ],
+    "01a2d1fb-b615-756c-bb52-b33c3b87dde4": [
+     "informatique",
+     "00"
+    ],
+    "01a2d1fb-b67a-7379-b93d-174491d56671": [
+     "menuiserie",
+     "27"
+    ],
+    "01a2d1fb-b711-7c7d-b6aa-e1a33196c589": [
+     "menuiserie",
+     "76"
+    ],
+    "01a2d1fb-b77d-702a-8051-2ac51b202619": [
+     "menuiserie",
+     "35"
+    ],
+    "01a2d1fb-b7e1-7067-901c-0f5a87d72eb8": [
+     "securite",
+     "16"
+    ],
+    "01a2d1fb-b851-7990-a2bf-28965073af59": [
+     "informatique",
+     "95"
     ]
    },
    "relances": 0
